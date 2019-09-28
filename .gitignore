@@ -3,3 +3,5 @@
 /vendor
 /.phpintel
 /.phpunit.result.cache
+config.bat
+node_modules
